@@ -12,7 +12,6 @@ export function Footer() {
           </span>
           <p className="text-muted-foreground text-sm">© 2026 Jumana Fathima EP</p>
         </div>
-      
       </div>
     </footer>
   );

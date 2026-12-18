@@ -52,22 +52,39 @@ export function Navbar() {
   const [active, setActive] = useState("#home");
 
   useEffect(() => {
-    const ids = NAV.map((n) => n.href.slice(1));
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) setActive(`#${visible.target.id}`);
-      },
-      { rootMargin: "-45% 0px -45% 0px", threshold: [0.05, 0.3, 0.6] },
-    );
-    ids.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-    return () => observer.disconnect();
-  }, []);
+  const updateActiveSection = () => {
+    const activationPoint = 160;
+
+    const visibleSections = NAV.map((item) => {
+      const section = document.getElementById(item.href.slice(1));
+
+      return {
+        href: item.href,
+        top: section?.getBoundingClientRect().top ?? Infinity,
+      };
+    }).filter((item) => item.top <= activationPoint);
+
+    visibleSections.sort((a, b) => b.top - a.top);
+
+    setActive(visibleSections[0]?.href ?? "#home");
+  };
+
+  updateActiveSection();
+
+  window.addEventListener("scroll", updateActiveSection, {
+    passive: true,
+  });
+
+  window.addEventListener("resize", updateActiveSection);
+
+  window.addEventListener("hashchange", updateActiveSection);
+
+  return () => {
+    window.removeEventListener("scroll", updateActiveSection);
+    window.removeEventListener("resize", updateActiveSection);
+    window.removeEventListener("hashchange", updateActiveSection);
+  };
+}, []);
 
   return (
     <header className="fixed inset-x-0 top-4 z-[60] px-4">

@@ -24,10 +24,7 @@ export function Experience() {
 
       <div ref={ref} className="relative mt-14 pl-8 sm:pl-12">
         <div className="bg-border absolute top-0 bottom-0 left-[7px] w-px sm:left-[11px]">
-          <motion.div
-            className="w-px"
-            style={{ height, background: "var(--gradient-signal)" }}
-          />
+          <motion.div className="w-px" style={{ height, background: "var(--gradient-signal)" }} />
         </div>
 
         <div className="space-y-8">

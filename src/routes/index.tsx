@@ -46,8 +46,8 @@ function Index() {
         <About />
         <Skills />
         <Experience />
-        <LiveProjects />
         <Projects />
+        <LiveProjects />
         <Contact />
       </main>
       <Footer />

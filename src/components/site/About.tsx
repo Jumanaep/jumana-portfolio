@@ -14,7 +14,7 @@ export function About() {
           </>
         }
       />
-  
+
       <div className="mt-8 grid grid-cols-1 gap-6 sm:gap-8 lg:mt-12 lg:grid-cols-[1.1fr_0.9fr]">
         <Reveal className="glass gradient-ring rounded-3xl p-8">
           <p className="mt-10 text-base leading-relaxed sm:text-lg">
@@ -27,14 +27,14 @@ export function About() {
           </p>
           <div className="mt-8 flex flex-wrap gap-2 sm:mt-10 lg:mt-12">
             {["Manual", "Automation", "API", "Agile", "Regression", "UI"].map((tag) => (
-           <span
-             key={tag}
-             className="glass-soft rounded-full px-3 py-1.5 text-[0.65rem] font-mono uppercase tracking-wider sm:px-3.5 sm:py-2 sm:text-[0.7rem]"
-           >
-             {tag}
+              <span
+                key={tag}
+                className="glass-soft rounded-full px-3 py-1.5 text-[0.65rem] font-mono uppercase tracking-wider sm:px-3.5 sm:py-2 sm:text-[0.7rem]"
+              >
+                {tag}
               </span>
-              ))}
-           </div>
+            ))}
+          </div>
         </Reveal>
 
         <div className="grid grid-cols-2 gap-3 sm:gap-4">

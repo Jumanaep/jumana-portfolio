@@ -2,6 +2,7 @@ import fedible from "@/assets/proj-fedible.png";
 import neocarz from "@/assets/proj-neocarz.png";
 import homebite from "@/assets/proj-homebite.png";
 import xchools from "@/assets/proj-xchools.png";
+import letzbooq from "@/assets/proj-letzbooq.png";
 
 export const NAV = [
   { label: "Home", href: "#home" },
@@ -22,22 +23,22 @@ export const ROLES = [
 
 export const STATS = [
   { label: "Experience", value: 1, suffix: "+ Years" },
-  { label: "Live Projects", value: 4, suffix: "" },
-  { label: "Manual and Automation Projects", value: 10, suffix: "" },
-  { label: "Bugs Reported", value: 500, suffix: "+" },
-  { label: "Test Cases Executed", value: 1000, suffix: "+" },
-  { label: "Automation Scripts", value: 100, suffix: "+" },
-  { label: "Modules Tested", value: 60, suffix: "+" },
+  { label: "Live Projects", value: 7, suffix: "" },
+  { label: "Manual and Automation Projects", value: 15, suffix: "" },
+  { label: "Bugs Reported", value: 1000, suffix: "+" },
+  { label: "Test Cases Executed", value: 4000, suffix: "+" },
+  { label: "Automation Scripts", value: 1000, suffix: "+" },
+  { label: "Modules Tested", value: 100, suffix: "+" },
   { label: "Bug Detection Accuracy", value: 98, suffix: "%" },
 ];
 
 export const DASHBOARD = [
-  { label: "Live Projects", value: 4, suffix: "+" },
-  { label: "Applications Tested", value: 15, suffix: "+" },
-  { label: "Test Cases", value: 1000, suffix: "+" },
-  { label: "Bugs Reported", value: 500, suffix: "+" },
-  { label: "Regression Cycles", value: 100, suffix: "+" },
-  { label: "Modules Tested", value: 60, suffix: "+" },
+  { label: "Live Projects", value: 7, suffix: "+" },
+  { label: "Applications Tested", value: 30, suffix: "+" },
+  { label: "Test Cases", value: 4000, suffix: "+" },
+  { label: "Bugs Reported", value: 1000, suffix: "+" },
+  { label: "Regression Cycles", value: 500, suffix: "+" },
+  { label: "Modules Tested", value: 100, suffix: "+" },
 ];
 
 export const SKILL_GROUPS = [
@@ -85,6 +86,24 @@ export const SKILL_GROUPS = [
 
 export const EXPERIENCE = [
   {
+    company: "LetzBooq",
+    role: "Travel & Booking Platform",
+    points: [
+      "Flight Booking",
+      "Hotel Booking",
+      "Visa Services",
+      "Cab Booking",
+      "eSIM Services",
+      "Airport Lounge Booking",
+      "Tour & Activities Booking",
+      "Train Booking",
+      "Bus Booking",
+      "Holiday Packages",
+      "Travel Search & Comparison",
+      "End-to-End Booking Workflows",
+    ],
+  },
+  {
     company: "Brands Trek Coders LLP",
     role: "QA Engineer",
     period: "June 2026 – Present",
@@ -125,6 +144,49 @@ export const EXPERIENCE = [
 ];
 
 export const LIVE_PROJECTS = [
+  {
+    name: "LetzBooq",
+    url: "https://letzbooq.com/",
+    domain: "Online Travel & Booking Platform (TravelTech)",
+    platform: "Web Application",
+    role: "Software Tester",
+    status: "Live",
+    image: letzbooq,
+    description:
+      "An integrated travel booking platform that allows users to search, compare, and book travel services, including flights, hotels, visa services, cabs, eSIMs, airport lounges, tours, trains, buses, and holiday packages.",
+    tech: [
+      "Manual Testing",
+      "Functional Testing",
+      "Regression Testing",
+      "Smoke Testing",
+      "Sanity Testing",
+      "UI Testing",
+      "Responsive Testing",
+      "Cross Browser Testing",
+      "Jira",
+    ],
+    responsibilities: [
+      "Flight Search & Booking",
+      "Hotel Search & Booking",
+      "Visa Application",
+      "Cab Booking",
+      "eSIM Services",
+      "Airport Lounge Booking",
+      "Tours & Activities",
+      "Train Booking",
+      "Bus Booking",
+      "Holiday Packages",
+      "Search & Filter Validation",
+      "Pricing & Fare Validation",
+      "Booking Workflow Testing",
+      "Responsive Testing",
+      "Functional Testing",
+      "Regression Testing",
+      "Bug Reporting",
+      "Retesting",
+    ],
+  },
+
   {
     name: "Fedible",
     url: "https://fedible.in/",
@@ -255,5 +317,5 @@ export const CONTACT = {
   location: "Calicut, Kerala, India",
   linkedin: "https://www.linkedin.com/in/jumanafathimaep/",
   github: "https://github.com/Jumanaep",
-  resume: "/Jumana Fathima Software Tester.pdf",
+  resume: "/Jumana_Software_Tester.pdf",
 };

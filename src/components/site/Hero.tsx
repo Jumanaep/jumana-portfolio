@@ -126,7 +126,6 @@ export function Hero() {
             >
               Hire Me
             </a>
-            
           </motion.div>
         </div>
 
@@ -148,8 +147,6 @@ export function Hero() {
               height={1100}
               className="aspect-[4/5] w-full rounded-[1.6rem] object-cover"
             />
-            
-            
           </motion.div>
         </motion.div>
       </div>

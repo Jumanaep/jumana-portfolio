@@ -1,14 +1,6 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-import {
-  Github,
-  Linkedin,
-  Loader2,
-  Mail,
-  MapPin,
-  Phone,
-  Send,
-} from "lucide-react";
+import { Github, Linkedin, Loader2, Mail, MapPin, Phone, Send } from "lucide-react";
 import { toast } from "sonner";
 import { CONTACT } from "./data";
 import { Reveal, SectionHeading } from "./primitives";
@@ -45,18 +37,12 @@ export function Contact() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    formData.append(
-      "access_key",
-      "3b466fb8-87b6-450d-ae88-77c20c704e4d"
-    );
+    formData.append("access_key", "3b466fb8-87b6-450d-ae88-77c20c704e4d");
 
-    const response = await fetch(
-      "https://api.web3forms.com/submit",
-      {
-        method: "POST",
-        body: formData,
-      }
-    );
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: formData,
+    });
 
     const result = await response.json();
 
@@ -64,8 +50,7 @@ export function Contact() {
 
     if (result.success) {
       toast.success("Message sent successfully!", {
-        description:
-          "Thank you for contacting me. I'll get back to you soon.",
+        description: "Thank you for contacting me. I'll get back to you soon.",
       });
 
       form.reset();
@@ -80,34 +65,19 @@ export function Contact() {
         eyebrow="Contact"
         title={
           <>
-            Let's talk about{" "}
-            <span className="gradient-text">
-              your release quality
-            </span>
+            Let's talk about <span className="gradient-text">your release quality</span>
           </>
         }
         lead="Available for QA Engineer roles and contract testing engagements."
       />
 
       <div className="mt-12 grid items-stretch gap-6 sm:gap-8 lg:mt-16 lg:grid-cols-[1.4fr_0.8fr]">
-
         {/* LEFT FORM */}
         <Reveal className="glass gradient-ring h-full rounded-[2rem] p-6 sm:p-8">
-          <form
-            onSubmit={onSubmit}
-            className="flex h-full flex-col"
-          >
-            <input
-              type="hidden"
-              name="subject"
-              value="New Portfolio Contact Message"
-            />
+          <form onSubmit={onSubmit} className="flex h-full flex-col">
+            <input type="hidden" name="subject" value="New Portfolio Contact Message" />
 
-            <input
-              type="hidden"
-              name="from_name"
-              value="Jumana Portfolio"
-            />
+            <input type="hidden" name="from_name" value="Jumana Portfolio" />
 
             <div className="flex-1 space-y-7">
               {FIELDS.map((field) => (
@@ -172,19 +142,15 @@ export function Contact() {
         {/* RIGHT CARD */}
         <Reveal className="glass gradient-ring flex h-full flex-col justify-between rounded-[2rem] p-7 sm:p-8">
           <div>
-            <h3 className="text-2xl font-semibold">
-              Contact Me
-            </h3>
+            <h3 className="text-2xl font-semibold">Contact Me</h3>
 
             <p className="text-muted-foreground mt-2 text-sm leading-7">
-              Looking for a Manual QA Engineer or need help
-              testing your web application?
+              Looking for a Manual QA Engineer or need help testing your web application?
               <br />
               I'd love to hear about your project.
             </p>
 
             <div className="mt-8 space-y-6">
-
               <a
                 href={`mailto:${CONTACT.email}`}
                 className="flex items-center gap-4 hover:text-[var(--signal)] transition-colors"
@@ -194,9 +160,7 @@ export function Contact() {
                 </div>
 
                 <div>
-                  <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                    Email
-                  </p>
+                  <p className="text-xs text-muted-foreground uppercase tracking-wider">Email</p>
 
                   <p>{CONTACT.email}</p>
                 </div>
@@ -211,9 +175,7 @@ export function Contact() {
                 </div>
 
                 <div>
-                  <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                    Phone
-                  </p>
+                  <p className="text-xs text-muted-foreground uppercase tracking-wider">Phone</p>
 
                   <p>{CONTACT.phone}</p>
                 </div>
@@ -225,14 +187,11 @@ export function Contact() {
                 </div>
 
                 <div>
-                  <p className="text-xs text-muted-foreground uppercase tracking-wider">
-                    Location
-                  </p>
+                  <p className="text-xs text-muted-foreground uppercase tracking-wider">Location</p>
 
                   <p>{CONTACT.location}</p>
                 </div>
               </div>
-
             </div>
           </div>
 

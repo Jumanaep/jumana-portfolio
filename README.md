@@ -370,7 +370,7 @@ Postman
 
 Agile
 
---------------------------------------------
+---
 
 Brands Trek Coders LLP
 
@@ -428,7 +428,7 @@ Project Status
 
 Role Badge
 
-----------------------------------------------------------
+---
 
 PROJECT
 
@@ -480,7 +480,7 @@ Responsibilities
 
 • Bug Reporting
 
-----------------------------------------------------------
+---
 
 PROJECT
 
@@ -526,7 +526,7 @@ Regression Testing
 
 Bug Reporting
 
-----------------------------------------------------------
+---
 
 PROJECT
 
@@ -580,7 +580,7 @@ UI Testing
 
 Bug Reporting
 
-----------------------------------------------------------
+---
 
 PROJECT
 
@@ -652,7 +652,7 @@ Description
 
 Performed end-to-end manual and automation testing of authentication, resume creation, validation, regression testing, and cross-browser compatibility.
 
---------------------------------------------
+---
 
 Project
 

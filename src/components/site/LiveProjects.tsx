@@ -4,7 +4,13 @@ import { ChevronDown, ExternalLink } from "lucide-react";
 import { LIVE_PROJECTS } from "./data";
 import { Reveal, SectionHeading } from "./primitives";
 
-function ProjectCard({ project, index }: { project: (typeof LIVE_PROJECTS)[number]; index: number }) {
+function ProjectCard({
+  project,
+  index,
+}: {
+  project: (typeof LIVE_PROJECTS)[number];
+  index: number;
+}) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -12,26 +18,27 @@ function ProjectCard({ project, index }: { project: (typeof LIVE_PROJECTS)[numbe
       delay={index * 0.06}
       className="glass gradient-ring group overflow-hidden rounded-[1.8rem]"
     >
-      <div className="relative overflow-hidden">
-        <img
-          src={project.image}
-          alt={`${project.name} — ${project.domain} interface`}
-          loading="lazy"
-          width={1200}
-          height={750}
-          className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"
-        />
-        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[var(--card)] to-transparent" />
-        <div className="absolute top-4 left-4 flex gap-2">
-          <span className="glass-soft rounded-full px-3 py-1 font-mono text-[0.65rem] tracking-[0.18em] uppercase">
-            {project.role}
-          </span>
-          <span className="glass-soft text-signal-3 flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[0.65rem] tracking-[0.18em] uppercase">
-            <span className="bg-signal-3 animate-pulse-glow h-1.5 w-1.5 rounded-full" />
-            {project.status}
-          </span>
-        </div>
-      </div>
+      <div className="group/image relative aspect-[16/9] overflow-hidden bg-[#0b1220]">
+  <img
+    src={project.image}
+    alt={`${project.name} — ${project.domain} interface`}
+    loading="lazy"
+    className="h-full w-full object-cover object-top transition-transform duration-500 group-hover/image:scale-[1.04]"
+  />
+
+  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+
+  <div className="absolute top-4 left-4 flex gap-2">
+    <span className="glass-soft rounded-full px-3 py-1 font-mono text-[0.65rem] tracking-[0.18em] uppercase">
+      {project.role}
+    </span>
+
+    <span className="glass-soft text-signal-3 flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[0.65rem] tracking-[0.18em] uppercase">
+      <span className="bg-signal-3 h-1.5 w-1.5 rounded-full" />
+      {project.status}
+    </span>
+  </div>
+</div>
 
       <div className="p-7">
         <div className="flex items-start justify-between gap-4">
@@ -67,9 +74,7 @@ function ProjectCard({ project, index }: { project: (typeof LIVE_PROJECTS)[numbe
           className="text-signal mt-6 inline-flex items-center gap-1.5 text-xs font-medium"
         >
           {open ? "Hide QA scope" : "View QA scope"}
-          <ChevronDown
-            className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`}
-          />
+          <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
         </button>
 
         <AnimatePresence initial={false}>
@@ -108,9 +113,9 @@ export function LiveProjects() {
             Products I helped <span className="gradient-text">ship with confidence</span>
           </>
         }
-        lead="Four production applications across FinTech, marketplace, food delivery, and school ERP domains."
+        lead="Five live applications across TravelTech, FinTech, automobile marketplace, food delivery, and school ERP domains."
       />
-      <div className="mt-12 grid gap-6 lg:grid-cols-2">
+      <div className="mt-12 grid items-start gap-6 lg:grid-cols-2">
         {LIVE_PROJECTS.map((project, i) => (
           <ProjectCard key={project.name} project={project} index={i} />
         ))}
