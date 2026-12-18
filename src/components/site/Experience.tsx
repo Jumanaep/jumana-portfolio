@@ -39,11 +39,6 @@ export function Experience() {
               <div className="glass gradient-ring rounded-3xl p-7">
                 <div className="flex flex-wrap items-center gap-3">
                   <h3 className="text-xl font-semibold">{job.company}</h3>
-                  {job.current && (
-                    <span className="text-signal-3 glass-soft rounded-full px-2.5 py-1 font-mono text-[0.65rem] tracking-[0.18em] uppercase">
-                      Current
-                    </span>
-                  )}
                 </div>
                 <p className="gradient-text mt-1 text-sm font-medium">{job.role}</p>
                 <p className="text-muted-foreground mt-1 font-mono text-xs">{job.period}</p>
